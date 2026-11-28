@@ -78,19 +78,19 @@
  </script> 
 </head>
 
-<body bgcolor="#FFFFFF" text="#000000" link="#000000" alink="#000000" vlink="#000000" topmargin=0 bottommargin=0 leftmargin=0 rightmargin=0 marginheight=0 marginwidth=0 style="width:100%;margin:0;padding:0;border:0 none;background-color:#FFFFFF;margin-left:auto;margin-right:auto;font-size:14px;font-family:sans-serif">
+<body id="body" bgcolor="#FFFFFF" text="#000000" link="#000000" alink="#000000" vlink="#000000" topmargin=0 bottommargin=0 leftmargin=0 rightmargin=0 marginheight=0 marginwidth=0 style="width:100%;margin:0;padding:0;border:0 none;background-color:#FFFFFF;margin-left:auto;margin-right:auto;font-size:14px;font-family:sans-serif">
 <div id="balk">
- <div id="balk1" bgcolor="#FFFFFF" style="width:100%;text-align:center;margin:0;padding:0px;border:0 none;background-color:#FFFFFF">
+ <div id="balk1" bgcolor="#FFFFFF" style="width:100%;text-align:center;margin:0;padding:0;border:0 none;background-color:#FFFFFF">
   <center>
-   <h2 style="margin-top:0px;margin-bottom:0px;word-wrap:break-word;white-space:normal">Kamergotchi Online</h2>
-   <div id="links" style="margin:0;padding:4px;border:0 none">
+   <h2 style="margin-top:0px;margin-bottom:0px;word-wrap:break-word;white-space:normal;font-family:sans-serif">Kamergotchi Online</h2>
+   <div id="links" style="margin:0;padding:4px;border:0 none;text-align:center">
     <center>
-     <a href="../Kamergotchi_Online/Kamergotchi_Online.html" id="link1" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Spel (standaardversie)</a> &nbsp; 
-     <a href="../Kamergotchi_Online_Legacy/Kamergotchi_Online_Legacy.html" id="link2" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Spel (legacyversie)</a> &nbsp; 
-     <a href="../Downloads/Downloads.html" id="link3" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Downloads</a> &nbsp; 
-     <a href="../Screenshots/Screenshots.html" id="link4" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Screenshots</a> &nbsp; 
-     <a href="../Geschiedenis/Geschiedenis.html" id="link5" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Geschiedenis</a> &nbsp; 
-     <a href="../Browsertest/Browsertest.html" id="link6" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Browsertest</a>
+     <a href="../Kamergotchi_Online/Kamergotchi_Online.html" id="link1" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Spel (standaardversie)</a> &nbsp; 
+     <a href="../Kamergotchi_Online_Legacy/Kamergotchi_Online_Legacy.html" id="link2" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Spel (legacyversie)</a> &nbsp; 
+     <a href="../Downloads/Downloads.html" id="link3" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Downloads</a> &nbsp; 
+     <a href="../Screenshots/Screenshots.html" id="link4" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Screenshots</a> &nbsp; 
+     <a href="../Geschiedenis/Geschiedenis.html" id="link5" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Geschiedenis</a> &nbsp; 
+     <a href="../Browsertest/Browsertest.html" id="link6" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Browsertest</a>
     </center>
    </div>
   </center>
@@ -99,12 +99,14 @@
 </div>
 <div id="achtergrond1" bgcolor="#FFFFFF" style="width:100%;margin:0;padding:0;background-color:#FFFFFF"><br><br></div>
 <div id="balk3" bgcolor="#000000" style="width:100%;height:1px;margin:0;padding:0;background-color:#000000;font-size:0;line-height:1px;overflow:hidden"></div>
-<div bgcolor="#FFFFFF" style="margin:0;padding:10px;border:0 none;text-align:left;background-color:#FFFFFF;word-wrap:break-word;white-space:normal">
+<div id="pagina" bgcolor="#FFFFFF" style="margin:0;padding:10px;border:0 none;text-align:left;background-color:#FFFFFF;word-wrap:break-word;white-space:normal"><br>
 <div style="text-align:center"><center>
- <center>
-  <div id="test">
+
+  <div id="test" style="text-align:center">
    <center>
-    <img id="Kamergotchis" src="Afbeeldingen/Browsertest.gif">
+    <div id="Kamergotchis" style="display:inline-block;width:520px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+     <img src=Afbeeldingen/Browsertest.gif border='0' width='520px'>
+    </center></div>
    </center>
   </div>
   <br><br>
@@ -134,20 +136,35 @@
     </form>
    </center>
   </div>
-  <div id="output2">
-   <center>
-    <br>
-    <br><br>Een foto van Tim en Nicola uit 1991 als GIF:<br><img id="GIF" src="Afbeeldingen/TimNicola.gif"><br>
-    <br><br>Het logo van kamergotchi Online als transparante PNG:<br><img id="PNG" width="143px" height="202px" src="Afbeeldingen/Logo-licht.png"><br>
-    <br><br>Het logo van kamergotchi Online als SVG:<br><img id="SVG" width="143px" height="202px" src="Afbeeldingen/Logo-licht.svg"><br>
-    <br><br>Een iFrame:<br>
-    <iframe id="iframe" src="Frames/Btest_Frame.html" width="200px" height="50px">
-      Als je dit leest, ondersteunt je browser geen iFrames.
-    </iframe>
-    <br>
-   </center>
-  </div>
- </center>
+  <br>
+  <div id="output2" style="text-align:center"><center>
+  <div id="GIF" style="display:inline-block;width:376px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Een foto van Tim en Nicola uit 1991 als GIF:<br><br>
+   <a href='Afbeeldingen/TimNicola.gif' style='text-decoration:none'><img src=Afbeeldingen/TimNicola.gif border='0' width='376px'></a><br><br><br>
+  </center></div>
+
+  <div id="PNG" style="display:inline-block;width:300px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Het logo van kamergotchi Online als transparante PNG:<br><br>
+   <a href='Afbeeldingen/Logo-licht.png' style='text-decoration:none'><img src=Afbeeldingen/Logo-licht.png border='0' width='143px'></a><br><br><br>
+  </center></div>
+
+  <div id="SVG" style="display:inline-block;width:300px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Het logo van kamergotchi Online als SVG:<br><br>
+   <a href='Afbeeldingen/Logo-licht.svg' style='text-decoration:none'><img src=Afbeeldingen/Logo-licht.svg border='0' width='143px'></a><br><br><br>
+  </center></div>
+
+  <div id="KLEUREN" style="display:inline-block;width:300px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Het web safe 256-kleurenpalet:<br><br>
+   <a href='Afbeeldingen/Pallet-256.gif' style='text-decoration:none'><img src=Afbeeldingen/Pallet-256.gif border='0' width='217px' height='50px'></a><br><br><br>
+  </center></div>
+
+  <div id="IFRAME" style="display:inline-block;width:300px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Een iFrame:<br><br>
+   <iframe id="iframe" src="Frames/Btest_Frame.html" width="200px" height="50px">Als je dit leest, ondersteunt je browser geen iFrames.</iframe><br><br><br>
+  </center></div>
+
+ <br><br>
+</center></div>
 <script type="text/javascript" language="JavaScript">
 document.testform.JStest.value="Tim: Deze browser ondersteunt Javascript."
 </script>
@@ -234,7 +251,7 @@ if (document.cookie.length > 0) {
   var resultaat= unescape(document.cookie.substring(offset, end))
  }
 }
-document.cookie = "test=Leeg;expires=Thu, 1 Jan 1970 00:00:00 GMT;path=/" 
+document.cookie = "test=Leeg;expires=Thu, 1 Jan 1970 01:00:00 GMT;path=/" 
 if (resultaat == "cookietest1") {
  document.testform.Cookie1test.value="Tim: Op deze browser werken cookies met een vaste verloopdatum wel."
 }
@@ -335,26 +352,6 @@ EXTTest()
 <script type="text/javascript" language="JavaScript1.1">
 if (typeof document.getElementById("test").innerHTML != "undefined") {
  document.testform.IDtest.value="Nicola: Deze browser ondersteunt document.getElementById en de eigenschap innerHTML."
- document.getElementById("Kamergotchis").style.maxWidth="90%"
- document.getElementById("Kamergotchis").style.border="0 none"
- document.getElementById("Kamergotchis").style.padding="0"
- document.getElementById("Kamergotchis").style.margin="0"
- document.getElementById("GIF").style.width="376px"
- document.getElementById("GIF").style.maxWidth="90%"
- document.getElementById("GIF").style.maxHeight=""
- document.getElementById("GIF").style.border="0 none"
- document.getElementById("GIF").style.padding="0"
- document.getElementById("GIF").style.margin="0"
- document.getElementById("PNG").style.width="143px"
- document.getElementById("PNG").style.maxWidth="90%"
- document.getElementById("PNG").style.maxHeight=""
- document.getElementById("PNG").style.border="0 none"
- document.getElementById("SVG").style.padding="0"
- document.getElementById("SVG").style.margin="0"
- document.getElementById("SVG").style.width="90%"
- document.getElementById("SVG").style.maxWidth="90%"
- document.getElementById("SVG").style.maxHeight="40vh"
- document.getElementById("SVG").style.border="0 none"
  document.getElementById("iframe").style.width="90%"
  document.testform.BegroetingTim.style.width="90%"
  document.testform.BegroetingNicola.style.width="90%"
@@ -384,9 +381,109 @@ if (typeof document.getElementById("test").innerHTML != "undefined") {
 <div id="achtergrond2" bgcolor="#FFFFFF" style="width:100%;margin:0;padding:0;background-color:#FFFFFF"><br><br></div>
 <script type="text/javascript" language="JavaScript1.3">
  <!--
- document.getElementById("achtergrond1").style.backgroundColor="#5AB5D8"
- document.getElementById("achtergrond2").style.backgroundColor="#5AB5D8"
- document.body.style.backgroundColor="#5AB5D8"
+  if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+   if (screen.colorDepth <= 7 || screen.pixelDepth <= 7) {
+    var achtergrondkleur = "#FFFFFF"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else if (screen.colorDepth <= 14 || screen.pixelDepth <= 14) {
+    var achtergrondkleur = "#666666"
+    var tekstkleur = "#CCCCCC"
+    var elementachtergrondkleur = "#333333"
+    var elementrandkleur = "#333333"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#333333"
+   }
+   else {
+    var achtergrondkleur = "#2D5A6B"
+    var tekstkleur = "#D3D3D3"
+    var elementachtergrondkleur = "#474747"
+    var elementrandkleur = "#3D3D3D"
+    var knopkleurrand = "#3D3D3D"
+    var knopkleurmidden = "#474747"
+   }
+  }
+  else {
+   if (screen.colorDepth <= 7 || screen.pixelDepth <= 7) {
+    var achtergrondkleur = "#FFFFFF"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else if (screen.colorDepth <= 14 || screen.pixelDepth <= 14) {
+    var achtergrondkleur = "#3399CC"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#FFFFFF"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else {
+    var achtergrondkleur = "#5AB5D8"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#FEFEFE"
+    var knopkleurmidden = "#EFEFEF"
+   }
+  }
+  document.getElementById("body").style.backgroundColor = achtergrondkleur
+  document.getElementById("body").bgColor = achtergrondkleur
+  document.getElementById("body").style.color = tekstkleur
+  document.getElementById("body").text = tekstkleur
+  document.getElementById("body").vlink = tekstkleur
+  document.getElementById("body").link = tekstkleur
+  document.getElementById("body").alink = tekstkleur
+  document.getElementById("achtergrond1").style.backgroundColor = achtergrondkleur
+  document.getElementById("pagina").style.color = tekstkleur
+  document.getElementById("pagina").style.backgroundColor = elementachtergrondkleur
+  document.getElementById("achtergrond2").style.backgroundColor = achtergrondkleur
+  document.getElementById("balk1").style.color = tekstkleur
+  document.getElementById("balk1").style.backgroundColor = elementachtergrondkleur
+  document.getElementById("balk2").style.color = elementrandkleur
+  document.getElementById("balk2").style.backgroundColor = elementrandkleur
+  document.getElementById("balk3").style.color = elementrandkleur
+  document.getElementById("balk3").style.backgroundColor = elementrandkleur
+  var links = document.getElementsByTagName('a')
+  for (var i = 0; i < links.length; i++) {
+   links[i].style.color = tekstkleur
+   links[i].style.backgroundColor = elementachtergrondkleur
+  }
+  var inputs = document.getElementsByTagName('input')
+  for (var i = 0; i < inputs.length; i++) {
+   if (inputs[i].type == "button") {
+    inputs[i].style.color = tekstkleur
+    inputs[i].style.backgroundColor = knopkleurmidden
+    inputs[i].style.borderColor = elementrandkleur
+   }
+   else {
+    inputs[i].style.color = tekstkleur
+    inputs[i].style.backgroundColor = elementachtergrondkleur
+    inputs[i].style.borderColor = elementrandkleur
+   }
+  }
+  var selects = document.getElementsByTagName('select')
+  for (var i = 0; i < selects.length; i++) {
+   selects[i].style.color = tekstkleur
+   selects[i].style.backgroundColor = elementachtergrondkleur
+   selects[i].style.borderColor = elementrandkleur
+  }
+  var textareas = document.getElementsByTagName('textarea')
+  for (var i = 0; i < textareas.length; i++) {
+   textareas[i].style.color = tekstkleur
+   textareas[i].style.backgroundColor = elementachtergrondkleur
+   textareas[i].style.borderColor = elementrandkleur
+  }
+  var imgs = document.getElementsByTagName('img')
+  for (var i = 0; i < imgs.length; i++) {
+   imgs[i].style= "max-width:100%;border:0 none;margin:0;padding:0"
+  }
  //-->
 </script>
 </body>

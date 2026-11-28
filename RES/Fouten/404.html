@@ -76,19 +76,19 @@
  </script>
 </head>
 
-<body bgcolor="#FFFFFF" text="#000000" link="#000000" alink="#000000" vlink="#000000" topmargin=0 bottommargin=0 leftmargin=0 rightmargin=0 marginheight=0 marginwidth=0 style="width:100%;margin:0;padding:0;border:0 none;background-color:#FFFFFF;margin-left:auto;margin-right:auto;font-size:14px;font-family:sans-serif">
+<body id="body" bgcolor="#FFFFFF" text="#000000" link="#000000" alink="#000000" vlink="#000000" topmargin=0 bottommargin=0 leftmargin=0 rightmargin=0 marginheight=0 marginwidth=0 style="width:100%;margin:0;padding:0;border:0 none;background-color:#FFFFFF;margin-left:auto;margin-right:auto;font-size:14px;font-family:sans-serif">
 <div id="balk">
- <div id="balk1" bgcolor="#FFFFFF" style="width:100%;text-align:center;margin:0;padding:0px;border:0 none;background-color:#FFFFFF">
+ <div id="balk1" bgcolor="#FFFFFF" style="width:100%;text-align:center;margin:0;padding:0;border:0 none;background-color:#FFFFFF">
   <center>
-   <h2 style="margin-top:0px;margin-bottom:0px;word-wrap:break-word;white-space:normal">Kamergotchi Online</h2>
-   <div id="links" style="margin:0;padding:4px;border:0 none">
+   <h2 style="margin-top:0px;margin-bottom:0px;word-wrap:break-word;white-space:normal;font-family:sans-serif">Kamergotchi Online</h2>
+   <div id="links" style="margin:0;padding:4px;border:0 none;text-align:center">
     <center>
-     <a href="../Kamergotchi_Online/Kamergotchi_Online.html" id="link1" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Spel (standaardversie)</a> &nbsp; 
-     <a href="../Kamergotchi_Online_Legacy/Kamergotchi_Online_Legacy.html" id="link2" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Spel (legacyversie)</a> &nbsp; 
-     <a href="../Downloads/Downloads.html" id="link3" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Downloads</a> &nbsp; 
-     <a href="../Screenshots/Screenshots.html" id="link4" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Screenshots</a> &nbsp; 
-     <a href="../Geschiedenis/Geschiedenis.html" id="link5" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Geschiedenis</a> &nbsp; 
-     <a href="../Browsertest/Browsertest.html" id="link6" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF">Browsertest</a>
+     <a href="../Kamergotchi_Online/Kamergotchi_Online.html" id="link1" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Spel (standaardversie)</a> &nbsp; 
+     <a href="../Kamergotchi_Online_Legacy/Kamergotchi_Online_Legacy.html" id="link2" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Spel (legacyversie)</a> &nbsp; 
+     <a href="../Downloads/Downloads.html" id="link3" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Downloads</a> &nbsp; 
+     <a href="../Screenshots/Screenshots.html" id="link4" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Screenshots</a> &nbsp; 
+     <a href="../Geschiedenis/Geschiedenis.html" id="link5" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Geschiedenis</a> &nbsp; 
+     <a href="../Browsertest/Browsertest.html" id="link6" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Browsertest</a>
     </center>
    </div>
   </center>
@@ -98,7 +98,13 @@
 <br>
 <br>
 <center>
- <img src='Afbeeldingen/Fout.gif' border='0px' style='width:260px;height:;max-width:100%;border:0 none'><br>
+ <div id="test" style="text-align:center">
+  <center>
+   <div id="Kamergotchis" style="display:inline-block;width:260px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+    <img src=Afbeeldingen/Fout.gif border='0' width='260px'>
+   </center></div>
+  </center>
+ </div>
  <br>
  <table id="chattabel" border="1" width="90%" height="150px" style="width:90%;height:150px;margin:0;padding:0;border-collapse:collapse;border:1px solid  #000000;background-color:#FFFFFF;text-align:top;margin-left:auto;margin-right:auto;table-layout:fixed;font-family:sans-serif">
   <tr>
@@ -108,6 +114,108 @@
   </tr>
  </table>
  <br>
+ <br>
 </center>
+<script type="text/javascript" language="JavaScript1.3">
+ <!--
+  if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+   if (screen.colorDepth <= 7 || screen.pixelDepth <= 7) {
+    var achtergrondkleur = "#FFFFFF"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else if (screen.colorDepth <= 14 || screen.pixelDepth <= 14) {
+    var achtergrondkleur = "#666666"
+    var tekstkleur = "#CCCCCC"
+    var elementachtergrondkleur = "#333333"
+    var elementrandkleur = "#333333"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#333333"
+   }
+   else {
+    var achtergrondkleur = "#2D5A6B"
+    var tekstkleur = "#D3D3D3"
+    var elementachtergrondkleur = "#474747"
+    var elementrandkleur = "#3D3D3D"
+    var knopkleurrand = "#3D3D3D"
+    var knopkleurmidden = "#474747"
+   }
+  }
+  else {
+   if (screen.colorDepth <= 7 || screen.pixelDepth <= 7) {
+    var achtergrondkleur = "#FFFFFF"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else if (screen.colorDepth <= 14 || screen.pixelDepth <= 14) {
+    var achtergrondkleur = "#3399CC"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#FFFFFF"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else {
+    var achtergrondkleur = "#5AB5D8"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#FEFEFE"
+    var knopkleurmidden = "#EFEFEF"
+   }
+  }
+  document.getElementById("body").style.backgroundColor = achtergrondkleur
+  document.getElementById("body").bgColor = achtergrondkleur
+  document.getElementById("body").style.color = tekstkleur
+  document.getElementById("body").text = tekstkleur
+  document.getElementById("body").vlink = tekstkleur
+  document.getElementById("body").link = tekstkleur
+  document.getElementById("body").alink = tekstkleur
+  document.getElementById("balk1").style.color = tekstkleur
+  document.getElementById("balk1").style.backgroundColor = elementachtergrondkleur
+  document.getElementById("balk2").style.color = elementrandkleur
+  document.getElementById("balk2").style.backgroundColor = elementrandkleur
+  var links = document.getElementsByTagName('a')
+  for (var i = 0; i < links.length; i++) {
+   links[i].style.color = tekstkleur
+   links[i].style.backgroundColor = elementachtergrondkleur
+  }
+  var inputs = document.getElementsByTagName('input')
+  for (var i = 0; i < inputs.length; i++) {
+   if (inputs[i].type == "button") {
+    inputs[i].style.color = tekstkleur
+    inputs[i].style.backgroundColor = knopkleurmidden
+    inputs[i].style.borderColor = elementrandkleur
+   }
+   else {
+    inputs[i].style.color = tekstkleur
+    inputs[i].style.backgroundColor = elementachtergrondkleur
+    inputs[i].style.borderColor = elementrandkleur
+   }
+  }
+  var selects = document.getElementsByTagName('select')
+  for (var i = 0; i < selects.length; i++) {
+   selects[i].style.color = tekstkleur
+   selects[i].style.backgroundColor = elementachtergrondkleur
+   selects[i].style.borderColor = elementrandkleur
+  }
+  var textareas = document.getElementsByTagName('textarea')
+  for (var i = 0; i < textareas.length; i++) {
+   textareas[i].style.color = tekstkleur
+   textareas[i].style.backgroundColor = elementachtergrondkleur
+   textareas[i].style.borderColor = elementrandkleur
+  }
+  var imgs = document.getElementsByTagName('img')
+  for (var i = 0; i < imgs.length; i++) {
+   imgs[i].style= "max-width:100%;border:0 none;margin:0;padding:0"
+  }
+ //-->
+</script>
 </body>
 </html>

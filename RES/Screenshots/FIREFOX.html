@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="nl-NL" style="width:100%;margin:0;padding:0;border:0 none">
+
+
+ <!--Kamergotchi is oorspronkelijk bedacht door Arjen Lubach van het VPRO-programma Zondag met Lubach.-->
+ <!--https://www.vpro.nl/zondag-met-lubach.html-->
+ <!--Webpagina en programma door Thomas Greve, met delen van het internet-->
+
+<head>
+ <meta charset="UTF-8">
+ <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+ <meta http-equiv="MSThemeCompatible" content="Yes">
+ <meta http-equiv="Content-Script-Type" content="text/javascript">
+ <meta http-equiv="Content-Style-Type" content="text/css">
+ <meta name="title" content="Mozilla Firefox">
+ <meta name="description" content="Screenshots van Kamergotchi Online in verschillende browsers">
+ <meta name="Subject" content="Kamergotchi">
+ <meta name="keywords" content="Kamergotchi Online, Kamergotchi, Zondag met Lubach, game">
+ <meta name="copyright" content="Kamergotchi is oorspronkelijk bedacht door Arjen Lubach van het VPRO-programma Zondag met Lubach: https://www.vpro.nl/zondag-met-lubach.html">
+ <meta name="page-type" content="Game">
+ <meta name="robots" content="index, nofollow">
+ <meta name="Generator" content="Notepad">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="HandheldFriendly" content="true">
+
+ <title>Mozilla Firefox</title>
+
+ <!--Standaard favicon -->
+ <link rel="shortcut icon" type="image/x-icon" sizes="16x16 24x24 32x32 48x48 64x64" href="../../favicon.ico">
+ <link rel="icon" type="image/x-icon" sizes="16x16 24x24 32x32 48x48 64x64" href="../../favicon.ico">
+
+ <!--Icoontjes voor het startscherm van iPhone OS/iOS/iPadOS-->
+ <meta name="apple-mobile-web-app-capable" content="yes">
+ <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon-180x180.png">
+ <link rel="apple-touch-icon" sizes="167x167" href="../../apple-touch-icon-167x167.png">  
+ <link rel="apple-touch-icon" sizes="152x152" href="../../apple-touch-icon-152x152.png">
+ <link rel="apple-touch-icon" sizes="120x120" href="../../apple-touch-icon-120x120.png">
+ <link rel="apple-touch-icon" sizes="114x114" href="../../apple-touch-icon-114x114.png">
+ <link rel="apple-touch-icon" sizes="76x76" href="../../apple-touch-icon-76x76.png">
+ <link rel="apple-touch-icon" sizes="72x72" href="../../apple-touch-icon-72x72.png">
+ <link rel="apple-touch-icon" sizes="60x60" href="../../apple-touch-icon-60x60.png">
+ <link rel="apple-touch-icon" sizes="57x57" href="../../apple-touch-icon-57x57.png">
+
+ <!--Icoon voor een vastgezet tablad op Safari voor Mac-->
+ <link rel="mask-icon" href="../../safari-pinned-tab.svg" color="#DA3332">
+
+ <!--PNG-favicons-->
+ <link rel="icon" type="image/png" sizes="192x192" href="../../android-chrome-192x192.png">
+ <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+ <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+ <meta name="mobile-web-app-capable" content="yes">
+ <link rel="manifest" href="../../site.webmanifest">
+ <meta name="theme-color" content="#5AB5D8" media="(prefers-color-scheme: light)">
+ <meta name="theme-color" content="#2D5A6B" media="(prefers-color-scheme: dark)">
+
+ <!--Icoontjes voor tegeltjes in Windows en Windows Phone-->
+ <meta name="msapplication-TileColor" content="#5AB5D8">
+ <meta name="msapplication-TileImage" content="../../mstile-144x144.png">
+ <meta name="msapplication-config" content="../../browserconfig.xml">
+
+ <!--Internet Explorer 5 en 6 vergeten de favicon nadat de cache is geleegd totdat de pagina opnieuw aan de favorieten wordt toegevoegd of wordt geladen-->
+ <!--[if lte IE 6]>
+  <script type="text/javascript" language="JavaScript">
+   (new Image).src="../../favicon.ico"
+  </script>
+ <![endif]-->
+
+ <script type="text/javascript" language="JavaScript">
+ <!--
+  //Zorgt ervoor dat er geen foutmedingen worden weergegeven. Sommige oude browsers worden anders overspoeld met foutmeldingen.
+  window.onerror = silenterror
+  function silenterror() {
+   return true
+ }
+ //-->
+ </script>
+</head>
+
+<body id="body" bgcolor="#FFFFFF" text="#000000" link="#000000" alink="#000000" vlink="#000000" topmargin=0 bottommargin=0 leftmargin=0 rightmargin=0 marginheight=0 marginwidth=0 style="width:100%;margin:0;padding:0;border:0 none;background-color:#FFFFFF;margin-left:auto;margin-right:auto;font-size:14px;font-family:sans-serif">
+<div id="balk">
+ <div id="balk1" bgcolor="#FFFFFF" style="width:100%;text-align:center;margin:0;padding:0;border:0 none;background-color:#FFFFFF">
+  <center>
+   <h2 style="margin-top:0px;margin-bottom:0px;word-wrap:break-word;white-space:normal;font-family:sans-serif">Kamergotchi Online</h2>
+   <div id="links" style="margin:0;padding:4px;border:0 none;text-align:center">
+    <center>
+     <a href="../Kamergotchi_Online/Kamergotchi_Online.html" id="link1" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Spel (standaardversie)</a> &nbsp; 
+     <a href="../Kamergotchi_Online_Legacy/Kamergotchi_Online_Legacy.html" id="link2" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Spel (legacyversie)</a> &nbsp; 
+     <a href="../Downloads/Downloads.html" id="link3" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Downloads</a> &nbsp; 
+     <a href="../Screenshots/Screenshots.html" id="link4" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Screenshots</a> &nbsp; 
+     <a href="../Geschiedenis/Geschiedenis.html" id="link5" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Geschiedenis</a> &nbsp; 
+     <a href="../Browsertest/Browsertest.html" id="link6" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Browsertest</a>
+    </center>
+   </div>
+  </center>
+ </div>
+ <div id="balk2" bgcolor="#000000" style="width:100%;height:1px;margin:0;padding:0;border:0;background-color:#000000;font-size:0;line-height:1px;overflow:hidden"></div>
+</div>
+<div id="achtergrond1" bgcolor="#FFFFFF" style="width:100%;margin:0;padding:0;background-color:#FFFFFF"><br><br></div>
+<div id="balk3" bgcolor="#000000" style="width:100%;height:1px;margin:0;padding:0;background-color:#000000;font-size:0;line-height:1px;overflow:hidden"></div>
+<div id="paginaheader" bgcolor="#FFFFFF" style="width:100%;text-align:center;margin:0;padding:0;border:0 none">
+ <center>
+  <table width="100%" border="0" style="width:100%;margin:0;padding:0;border:0 none;border-collapse:collapse;table-layout:fixed">
+   <tr>
+    <td width="30%" align="left" style="width:30%;text-align:left;padding-left:10px;word-wrap:break-word;border:0 none">
+    <a href="../Screenshots/MOZILLA.html">Vorige</a>
+    </td>
+    <td width="40%" align="center" style="width:40%;text-align:center;word-wrap:break-word;border:0 none">
+     <center><a href="../Screenshots/Screenshots.html">Terug</a></center>
+    </td>
+    <td width="30%" align="right" style="width:30%;text-align:right;padding-right:10px;word-wrap:break-word;border:0 none">
+     <a href="../Screenshots/NETSCAPE.html">Volgende</a>
+    </td>
+   </tr>
+  </table>
+ </center>
+</div>
+<div id="balk4" bgcolor="#000000" style="width:100%;height:1px;margin:0;padding:0;background-color:#000000;font-size:0;line-height:1px;overflow:hidden"></div>
+<div id="pagina" bgcolor="#FFFFFF" style="margin:0;padding:10px;border:0 none;text-align:left;background-color:#FFFFFF;word-wrap:break-word;white-space:normal"><br>
+ <div style="text-align:center"><center>
+
+  <center><h2 id="FF">Mozilla Firefox (Gecko)</h2></center>
+
+  <div id="PHOENIX01" style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Phoenix 0.1 (2002)<br>
+   (Windows XP)<br>
+   (Kamergotchi Online 2.13)<br><br>
+   <a href='Screenshots/Screenshots/PHOENIX01.png' style='text-decoration:none'><img src=Screenshots/Thumbnails/PHOENIX01.gif border='1px' width='512px'></a><br><br><br>
+  </center></div>
+
+  <div id="FB06" style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Firebird 0.6 (2003)<br>
+   (Windows XP)<br>
+   (Kamergotchi Online 2.13)<br><br>
+   <a href='Screenshots/Screenshots/FB06.png'> <img src=Screenshots/Thumbnails/FB06.gif border='1px' width='512px'></a><br><br><br>
+  </center></div>
+
+  <div id="FF093" style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Firefox 0.93 (2004)<br>
+   (Ubuntu 4.10)<br>
+   (Kamergotchi Online 2.13)<br><br>
+   <a href='Screenshots/Screenshots/FF093.png' style='text-decoration:none'><img src=Screenshots/Thumbnails/FF093.gif border='1px' width='512px'></a><br><br><br>
+  </center></div>
+
+  <div id="FF1" style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Firefox 1 (2004)<br>
+   (Windows XP)<br>
+   (Kamergotchi Online 2.13)<br><br>
+   <a href='Screenshots/Screenshots/FF1.png' style='text-decoration:none'><img src=Screenshots/Thumbnails/FF1.gif border='1px' width='512px'></a><br><br><br>
+  </center></div>
+
+  <div id="FF18" style="display:inline-block;width:300px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Firefox 18 (2013)<br>
+   (Firefox OS)<br>
+   (Kamergotchi Online 2.13)<br><br>
+   <a href='Screenshots/Screenshots/FF18.png' style='text-decoration:none'><img src=Screenshots/Thumbnails/FF18.gif border='1px' width='191px'></a><br><br><br>
+  </center></div>
+
+  <div id="FF67" style="display:inline-block;width:698px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Firefox 67 (2019)<br>
+   (Android 4.2.2)<br>
+   (Kamergotchi Online 2.10)<br><br>
+   <a href='Screenshots/Screenshots/FF67P.png' style='text-decoration:none'><img src=Screenshots/Thumbnails/FF67P.gif border='1px' width='176px'></a>
+   <a href='Screenshots/Screenshots/FF67L.png' style='text-decoration:none'><img src=Screenshots/Thumbnails/FF67L.gif border='1px' width='512px'></a><br><br><br>
+  </center></div>
+
+  <div id="FF156" style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+   Firefox 156 (2026)<br>
+   (Windows 11)<br>
+   (Kamergotchi Online 2.13)<br><br>
+   <a href='Screenshots/Screenshots/FF156.png'> <img src=Screenshots/Thumbnails/FF156.gif border='1px' width='512px'></a><br><br><br>
+  </center></div>
+
+  <br><br>
+ </center></div>
+</div>
+<div id="balk5" bgcolor="#000000" style="width:100%;height:1px;margin:0;padding:0;background-color:#000000;font-size:0;line-height:1px;overflow:hidden"></div>
+<div id="achtergrond2" bgcolor="#FFFFFF" style="width:100%;margin:0;padding:0;background-color:#FFFFFF"><br><br></div>
+<script type="text/javascript" language="JavaScript1.3">
+ <!--
+  if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+   if (screen.colorDepth <= 7 || screen.pixelDepth <= 7) {
+    var achtergrondkleur = "#FFFFFF"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else if (screen.colorDepth <= 14 || screen.pixelDepth <= 14) {
+    var achtergrondkleur = "#666666"
+    var tekstkleur = "#CCCCCC"
+    var elementachtergrondkleur = "#333333"
+    var elementrandkleur = "#333333"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#333333"
+   }
+   else {
+    var achtergrondkleur = "#2D5A6B"
+    var tekstkleur = "#D3D3D3"
+    var elementachtergrondkleur = "#474747"
+    var elementrandkleur = "#3D3D3D"
+    var knopkleurrand = "#3D3D3D"
+    var knopkleurmidden = "#474747"
+   }
+  }
+  else {
+   if (screen.colorDepth <= 7 || screen.pixelDepth <= 7) {
+    var achtergrondkleur = "#FFFFFF"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else if (screen.colorDepth <= 14 || screen.pixelDepth <= 14) {
+    var achtergrondkleur = "#3399CC"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#FFFFFF"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else {
+    var achtergrondkleur = "#5AB5D8"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#FEFEFE"
+    var knopkleurmidden = "#EFEFEF"
+   }
+  }
+  document.getElementById("body").style.backgroundColor = achtergrondkleur
+  document.getElementById("body").bgColor = achtergrondkleur
+  document.getElementById("body").style.color = tekstkleur
+  document.getElementById("body").text = tekstkleur
+  document.getElementById("body").vlink = tekstkleur
+  document.getElementById("body").link = tekstkleur
+  document.getElementById("body").alink = tekstkleur
+  document.getElementById("achtergrond1").style.backgroundColor = achtergrondkleur
+  document.getElementById("pagina").style.color = tekstkleur
+  document.getElementById("pagina").style.backgroundColor = elementachtergrondkleur
+  document.getElementById("paginaheader").style.color = tekstkleur
+  document.getElementById("paginaheader").style.backgroundColor = elementachtergrondkleur
+  document.getElementById("achtergrond2").style.backgroundColor = achtergrondkleur
+  document.getElementById("balk1").style.color = tekstkleur
+  document.getElementById("balk1").style.backgroundColor = elementachtergrondkleur
+  document.getElementById("balk2").style.color = elementrandkleur
+  document.getElementById("balk2").style.backgroundColor = elementrandkleur
+  document.getElementById("balk3").style.color = elementrandkleur
+  document.getElementById("balk3").style.backgroundColor = elementrandkleur
+  document.getElementById("balk4").style.color = elementrandkleur
+  document.getElementById("balk4").style.backgroundColor = elementrandkleur
+  document.getElementById("balk5").style.color = elementrandkleur
+  document.getElementById("balk5").style.backgroundColor = elementrandkleur
+  var links = document.getElementsByTagName('a')
+  for (var i = 0; i < links.length; i++) {
+   links[i].style.color = tekstkleur
+   links[i].style.backgroundColor = elementachtergrondkleur
+  }
+  var inputs = document.getElementsByTagName('input')
+  for (var i = 0; i < inputs.length; i++) {
+   if (inputs[i].type == "button") {
+    inputs[i].style.color = tekstkleur
+    inputs[i].style.backgroundColor = knopkleurmidden
+    inputs[i].style.borderColor = elementrandkleur
+   }
+   else {
+    inputs[i].style.color = tekstkleur
+    inputs[i].style.backgroundColor = elementachtergrondkleur
+    inputs[i].style.borderColor = elementrandkleur
+   }
+  }
+  var selects = document.getElementsByTagName('select')
+  for (var i = 0; i < selects.length; i++) {
+   selects[i].style.color = tekstkleur
+   selects[i].style.backgroundColor = elementachtergrondkleur
+   selects[i].style.borderColor = elementrandkleur
+  }
+  var textareas = document.getElementsByTagName('textarea')
+  for (var i = 0; i < textareas.length; i++) {
+   textareas[i].style.color = tekstkleur
+   textareas[i].style.backgroundColor = elementachtergrondkleur
+   textareas[i].style.borderColor = elementrandkleur
+  }
+  var imgs = document.getElementsByTagName('img')
+  for (var i = 0; i < imgs.length; i++) {
+   imgs[i].style= "max-width:100%;border:1px solid black;margin:0;padding:0"
+  }
+ //-->
+</script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="nl-NL" style="width:100%;margin:0;padding:0;border:0 none">
+
+
+ <!--Kamergotchi is oorspronkelijk bedacht door Arjen Lubach van het VPRO-programma Zondag met Lubach.-->
+ <!--https://www.vpro.nl/zondag-met-lubach.html-->
+ <!--Webpagina en programma door Thomas Greve, met delen van het internet-->
+
+<head>
+ <meta charset="UTF-8">
+ <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+ <meta http-equiv="MSThemeCompatible" content="Yes">
+ <meta http-equiv="Content-Script-Type" content="text/javascript">
+ <meta http-equiv="Content-Style-Type" content="text/css">
+ <meta name="title" content="Kamergotchi 1.04">
+ <meta name="description" content="De geschiedenis van dit project">
+ <meta name="Subject" content="Kamergotchi">
+ <meta name="keywords" content="Kamergotchi Online, Kamergotchi, Zondag met Lubach, game">
+ <meta name="copyright" content="Kamergotchi is oorspronkelijk bedacht door Arjen Lubach van het VPRO-programma Zondag met Lubach: https://www.vpro.nl/zondag-met-lubach.html">
+ <meta name="page-type" content="Game">
+ <meta name="robots" content="index, nofollow">
+ <meta name="Generator" content="Notepad">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="HandheldFriendly" content="true">
+
+ <title>Kamergotchi 1.04</title>
+
+ <!--Standaard favicon -->
+ <link rel="shortcut icon" type="image/x-icon" sizes="16x16 24x24 32x32 48x48 64x64" href="../../favicon.ico">
+ <link rel="icon" type="image/x-icon" sizes="16x16 24x24 32x32 48x48 64x64" href="../../favicon.ico">
+
+ <!--Icoontjes voor het startscherm van iPhone OS/iOS/iPadOS-->
+ <meta name="apple-mobile-web-app-capable" content="yes">
+ <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon-180x180.png">
+ <link rel="apple-touch-icon" sizes="167x167" href="../../apple-touch-icon-167x167.png">  
+ <link rel="apple-touch-icon" sizes="152x152" href="../../apple-touch-icon-152x152.png">
+ <link rel="apple-touch-icon" sizes="120x120" href="../../apple-touch-icon-120x120.png">
+ <link rel="apple-touch-icon" sizes="114x114" href="../../apple-touch-icon-114x114.png">
+ <link rel="apple-touch-icon" sizes="76x76" href="../../apple-touch-icon-76x76.png">
+ <link rel="apple-touch-icon" sizes="72x72" href="../../apple-touch-icon-72x72.png">
+ <link rel="apple-touch-icon" sizes="60x60" href="../../apple-touch-icon-60x60.png">
+ <link rel="apple-touch-icon" sizes="57x57" href="../../apple-touch-icon-57x57.png">
+
+ <!--Icoon voor een vastgezet tablad op Safari voor Mac-->
+ <link rel="mask-icon" href="../../safari-pinned-tab.svg" color="#DA3332">
+
+ <!--PNG-favicons-->
+ <link rel="icon" type="image/png" sizes="192x192" href="../../android-chrome-192x192.png">
+ <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+ <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+ <meta name="mobile-web-app-capable" content="yes">
+ <link rel="manifest" href="../../site.webmanifest">
+ <meta name="theme-color" content="#5AB5D8" media="(prefers-color-scheme: light)">
+ <meta name="theme-color" content="#2D5A6B" media="(prefers-color-scheme: dark)">
+
+ <!--Icoontjes voor tegeltjes in Windows en Windows Phone-->
+ <meta name="msapplication-TileColor" content="#5AB5D8">
+ <meta name="msapplication-TileImage" content="../../mstile-144x144.png">
+ <meta name="msapplication-config" content="../../browserconfig.xml">
+
+ <!--Internet Explorer 5 en 6 vergeten de favicon nadat de cache is geleegd totdat de pagina opnieuw aan de favorieten wordt toegevoegd of wordt geladen-->
+ <!--[if lte IE 6]>
+  <script type="text/javascript" language="JavaScript">
+   (new Image).src="../../favicon.ico"
+  </script>
+ <![endif]-->
+
+ <script type="text/javascript" language="JavaScript">
+ <!--
+  //Zorgt ervoor dat er geen foutmedingen worden weergegeven. Sommige oude browsers worden anders overspoeld met foutmeldingen.
+  window.onerror = silenterror
+  function silenterror() {
+   return true
+ }
+ //-->
+ </script>
+</head>
+
+<body id="body" bgcolor="#FFFFFF" text="#000000" link="#000000" alink="#000000" vlink="#000000" topmargin=0 bottommargin=0 leftmargin=0 rightmargin=0 marginheight=0 marginwidth=0 style="width:100%;margin:0;padding:0;border:0 none;background-color:#FFFFFF;margin-left:auto;margin-right:auto;font-size:14px;font-family:sans-serif">
+<div id="balk">
+ <div id="balk1" bgcolor="#FFFFFF" style="width:100%;text-align:center;margin:0;padding:0;border:0 none;background-color:#FFFFFF">
+  <center>
+   <h2 style="margin-top:0px;margin-bottom:0px;word-wrap:break-word;white-space:normal;font-family:sans-serif">Kamergotchi Online</h2>
+   <div id="links" style="margin:0;padding:4px;border:0 none;text-align:center">
+    <center>
+     <a href="../Kamergotchi_Online/Kamergotchi_Online.html" id="link1" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Spel (standaardversie)</a> &nbsp; 
+     <a href="../Kamergotchi_Online_Legacy/Kamergotchi_Online_Legacy.html" id="link2" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Spel (legacyversie)</a> &nbsp; 
+     <a href="../Downloads/Downloads.html" id="link3" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Downloads</a> &nbsp; 
+     <a href="../Screenshots/Screenshots.html" id="link4" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Screenshots</a> &nbsp; 
+     <a href="../Geschiedenis/Geschiedenis.html" id="link5" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Geschiedenis</a> &nbsp; 
+     <a href="../Browsertest/Browsertest.html" id="link6" style="word-wrap:break-word;color:#000000;background-color:#FFFFFF;font-family:sans-serif">Browsertest</a>
+    </center>
+   </div>
+  </center>
+ </div>
+ <div id="balk2" bgcolor="#000000" style="width:100%;height:1px;margin:0;padding:0;border:0;background-color:#000000;font-size:0;line-height:1px;overflow:hidden"></div>
+</div>
+<div id="achtergrond1" bgcolor="#FFFFFF" style="width:100%;margin:0;padding:0;background-color:#FFFFFF"><br><br></div>
+<div id="balk3" bgcolor="#000000" style="width:100%;height:1px;margin:0;padding:0;background-color:#000000;font-size:0;line-height:1px;overflow:hidden"></div>
+<div id="paginaheader" bgcolor="#FFFFFF" style="width:100%;text-align:center;margin:0;padding:0;border:0 none">
+ <center>
+  <table width="100%" border="0" style="width:100%;margin:0;padding:0;border:0 none;border-collapse:collapse;table-layout:fixed">
+   <tr>
+    <td width="30%" align="left" style="width:30%;text-align:left;padding-left:10px;word-wrap:break-word;border:0 none">
+    <a href="../Geschiedenis/KGB103.html">Vorige</a>
+    </td>
+    <td width="40%" align="center" style="width:40%;text-align:center;word-wrap:break-word;border:0 none">
+     <center><a href="../Geschiedenis/Geschiedenis.html">Terug</a></center>
+    </td>
+    <td width="30%" align="right" style="width:30%;text-align:right;padding-right:10px;word-wrap:break-word;border:0 none">
+     <a href="../Geschiedenis/KGB105.html">Volgende</a>
+    </td>
+   </tr>
+  </table>
+ </center>
+</div>
+<div id="balk4" bgcolor="#000000" style="width:100%;height:1px;margin:0;padding:0;background-color:#000000;font-size:0;line-height:1px;overflow:hidden"></div>
+<div id="pagina" bgcolor="#FFFFFF" style="margin:0;padding:10px;border:0 none;text-align:left;background-color:#FFFFFF;word-wrap:break-word;white-space:normal"><br>
+
+<h2 style="word-wrap:break-word;white-space:normal" id="KGB104">Kamergotchi 1.04 (26 april 2017)</h2>
+In deze versie zijn het instellingenmenu en het informatiemenu toegevoegd, met Jan-Peter Balkenende als speciale Kamergotchi voor deze menu's.<br>
+Het gegevensmenu kan de Kamergotchi-versie tonen, berekenen of er in een jaar Tweede Kamerverkiezingen zijn en wanneer de volgende zijn, op basis van een jaar met verkiezingen en een termijn van vier jaar. Ook kan dit menu informatie geven over alle gebruikte bestandsextensies. Daar zitten een paar aangepaste extensies tussen, zo is .kgper gebruikt voor de png-afbeeldingen van de personages.<br>
+In het instellingenmenu kun je het jaar waarin de volgende Tweede Kamerverkiezingen zijn aanpassen. Dit is het referentiepunt voor de berekeningen. Ook kun je bij de instelingen "advanced graphics" aan of uitzetten. Dit is het nieuwe uiterlijk van Kamergotchi met een witte achtergrond, gekleurde tekst en speciale tekens voor lijnen en randen. De kleur van de tekst verschilt per personage. "Advanced Graphcs" staat standaard aan.<br>
+In deze versie is er tevens een overzicht van alle Kamergotchi's toegevoegd, dit werkt met een HTML-pagina.<br>
+Ten slotte geeft deze versie bij het starten van een nieuw spel een waarschuwing dat als je op het personage klikt (in een venster van Internet Explorer in kioskmodus), het spelvenster en de taakbalk verdwijnen en dat deze met alt+tab terug zijn te halen.<br>
+De onderstaande screenshots zijn steeds met en zonder "advanced graphics".
+<br><br><div style="width:100%;text-align:center;margin:0;padding:0;border:0;font-size:0"><center>
+ <div style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+  <a href='Screenshots/KGB104_spel_AG.png' style='text-decoration:none'><img src=Thumbnails/KGB104_spel_AG.gif border='1px' width='512px'></a><br><br><br>
+ </center></div>
+ <div style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+  <a href='Screenshots/KGB104_spel.png' style='text-decoration:none'><img src=Thumbnails/KGB104_spel.gif border='1px' width='512px'></a><br><br><br>
+ </center></div>
+ <div style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+  <a href='Screenshots/KGB104_hoofdmenu_AG.png' style='text-decoration:none'><img src=Thumbnails/KGB104_hoofdmenu_AG.gif border='1px' width='512px'></a><br><br><br>
+ </center></div>
+ <div style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+  <a href='Screenshots/KGB104_hoofdmenu.png' style='text-decoration:none'><img src=Thumbnails/KGB104_hoofdmenu.gif border='1px' width='512px'></a><br><br><br>
+ </center></div>
+ <div style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+  <a href='Screenshots/KGB104_instellingen_AG.png' style='text-decoration:none'><img src=Thumbnails/KGB104_instellingen_AG.gif border='1px' width='512px'></a><br><br><br>
+ </center></div>
+ <div style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+  <a href='Screenshots/KGB104_instellingen.png' style='text-decoration:none'><img src=Thumbnails/KGB104_instellingen.gif border='1px' width='512px'></a><br><br><br>
+ </center></div>
+ <div style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+  <a href='Screenshots/KGB104_gegevens_AG.png' style='text-decoration:none'><img src=Thumbnails/KGB104_gegevens_AG.gif border='1px' width='512px'></a><br><br><br>
+ </center></div>
+ <div style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+  <a href='Screenshots/KGB104_gegevens.png' style='text-decoration:none'><img src=Thumbnails/KGB104_gegevens.gif border='1px' width='512px'></a><br><br><br>
+ </center></div>
+ <div style="display:inline-block;width:512px;max-width:100%;vertical-align:top;margin:2px;zoom:1;text-align:center;*display:inline"><center>
+  <a href='Screenshots/KGB104_overzicht.png' style='text-decoration:none'><img src=Thumbnails/KGB104_overzicht.gif border='1px' width='512px'></a><br><br><br>
+ </center></div>
+
+ </center></div>
+ <br><br>
+</div>
+<div id="balk5" bgcolor="#000000" style="width:100%;height:1px;margin:0;padding:0;background-color:#000000;font-size:0;line-height:1px;overflow:hidden"></div>
+<div id="achtergrond2" bgcolor="#FFFFFF" style="width:100%;margin:0;padding:0;background-color:#FFFFFF"><br><br></div>
+<script type="text/javascript" language="JavaScript1.3">
+ <!--
+  if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+   if (screen.colorDepth <= 7 || screen.pixelDepth <= 7) {
+    var achtergrondkleur = "#FFFFFF"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else if (screen.colorDepth <= 14 || screen.pixelDepth <= 14) {
+    var achtergrondkleur = "#666666"
+    var tekstkleur = "#CCCCCC"
+    var elementachtergrondkleur = "#333333"
+    var elementrandkleur = "#333333"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#333333"
+   }
+   else {
+    var achtergrondkleur = "#2D5A6B"
+    var tekstkleur = "#D3D3D3"
+    var elementachtergrondkleur = "#474747"
+    var elementrandkleur = "#3D3D3D"
+    var knopkleurrand = "#3D3D3D"
+    var knopkleurmidden = "#474747"
+   }
+  }
+  else {
+   if (screen.colorDepth <= 7 || screen.pixelDepth <= 7) {
+    var achtergrondkleur = "#FFFFFF"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#000000"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else if (screen.colorDepth <= 14 || screen.pixelDepth <= 14) {
+    var achtergrondkleur = "#3399CC"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#FFFFFF"
+    var knopkleurmidden = "#FFFFFF"
+   }
+   else {
+    var achtergrondkleur = "#5AB5D8"
+    var tekstkleur = "#000000"
+    var elementachtergrondkleur = "#FFFFFF"
+    var elementrandkleur = "#000000"
+    var knopkleurrand = "#FEFEFE"
+    var knopkleurmidden = "#EFEFEF"
+   }
+  }
+  document.getElementById("body").style.backgroundColor = achtergrondkleur
+  document.getElementById("body").bgColor = achtergrondkleur
+  document.getElementById("body").style.color = tekstkleur
+  document.getElementById("body").text = tekstkleur
+  document.getElementById("body").vlink = tekstkleur
+  document.getElementById("body").link = tekstkleur
+  document.getElementById("body").alink = tekstkleur
+  document.getElementById("achtergrond1").style.backgroundColor = achtergrondkleur
+  document.getElementById("pagina").style.color = tekstkleur
+  document.getElementById("pagina").style.backgroundColor = elementachtergrondkleur
+  document.getElementById("paginaheader").style.color = tekstkleur
+  document.getElementById("paginaheader").style.backgroundColor = elementachtergrondkleur
+  document.getElementById("achtergrond2").style.backgroundColor = achtergrondkleur
+  document.getElementById("balk1").style.color = tekstkleur
+  document.getElementById("balk1").style.backgroundColor = elementachtergrondkleur
+  document.getElementById("balk2").style.color = elementrandkleur
+  document.getElementById("balk2").style.backgroundColor = elementrandkleur
+  document.getElementById("balk3").style.color = elementrandkleur
+  document.getElementById("balk3").style.backgroundColor = elementrandkleur
+  document.getElementById("balk4").style.color = elementrandkleur
+  document.getElementById("balk4").style.backgroundColor = elementrandkleur
+  document.getElementById("balk5").style.color = elementrandkleur
+  document.getElementById("balk5").style.backgroundColor = elementrandkleur
+  var links = document.getElementsByTagName('a')
+  for (var i = 0; i < links.length; i++) {
+   links[i].style.color = tekstkleur
+   links[i].style.backgroundColor = elementachtergrondkleur
+  }
+  var inputs = document.getElementsByTagName('input')
+  for (var i = 0; i < inputs.length; i++) {
+   if (inputs[i].type == "button") {
+    inputs[i].style.color = tekstkleur
+    inputs[i].style.backgroundColor = knopkleurmidden
+    inputs[i].style.borderColor = elementrandkleur
+   }
+   else {
+    inputs[i].style.color = tekstkleur
+    inputs[i].style.backgroundColor = elementachtergrondkleur
+    inputs[i].style.borderColor = elementrandkleur
+   }
+  }
+  var selects = document.getElementsByTagName('select')
+  for (var i = 0; i < selects.length; i++) {
+   selects[i].style.color = tekstkleur
+   selects[i].style.backgroundColor = elementachtergrondkleur
+   selects[i].style.borderColor = elementrandkleur
+  }
+  var textareas = document.getElementsByTagName('textarea')
+  for (var i = 0; i < textareas.length; i++) {
+   textareas[i].style.color = tekstkleur
+   textareas[i].style.backgroundColor = elementachtergrondkleur
+   textareas[i].style.borderColor = elementrandkleur
+  }
+  var imgs = document.getElementsByTagName('img')
+  for (var i = 0; i < imgs.length; i++) {
+   imgs[i].style= "max-width:100%;border:1px solid black;margin:0;padding:0"
+  }
+ //-->
+</script>
+</body>
+</html>
